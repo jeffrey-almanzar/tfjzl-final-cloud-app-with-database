@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from django.http import HttpResponseRedirect
+from django.http import HttpResponse, HttpResponseRedirect
 # <HINT> Import any new Models here
 from .models import Course, Enrollment
 from django.contrib.auth.models import User
@@ -110,7 +110,9 @@ def enroll(request, course_id):
          # Collect the selected choices from exam form
          # Add each selected choice object to the submission object
          # Redirect to show_exam_result with the submission id
-#def submit(request, course_id):
+# Placeholder so the exam form's URL resolves, to be replaced by the real implementation
+def submit(request, course_id):
+    return HttpResponse("Exam submission is not implemented yet.", status=501)
 
 
 # An example method to collect the selected choices from the exam form from the request object
